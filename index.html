@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Fathima Mehrin | Aspiring AI Engineer</title>
+<meta name="claude:search" content="Portfolio of Fathima Mehrin, an aspiring AI engineer, in black, maroon and burgundy. It has a walking intro, about, skills, projects, certifications, a learning roadmap, a question box, a resume view and contact details.">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0d080a;--card:#170d11;--line:#3a1b24;--text:#f3e9e6;--muted:#b7a3a5;--maroon:#6d1228;--burg:#8e1f3a;--hi:#e0566f}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:70px}
+body{background:var(--bg);color:var(--text);font:16px/1.65 Inter,system-ui,sans-serif;overflow-x:hidden}
+h1,h2,h3{font-family:'Playfair Display',Georgia,serif;font-weight:600;line-height:1.2}
+a{color:var(--hi);text-decoration:none}img{max-width:100%;display:block}
+.wrap{max-width:1040px;margin:auto;padding:0 22px}
+section{padding:72px 0;border-top:1px solid var(--line)}
+h2{font-size:2rem;margin-bottom:26px}
+.grid{display:grid;gap:18px;grid-template-columns:repeat(auto-fit,minmax(min(280px,100%),1fr))}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:22px;min-width:0}
+.muted{color:var(--muted)}
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.tags span{border:1px solid var(--line);border-radius:99px;padding:3px 12px;font-size:.85rem}
+.btn{display:inline-block;padding:10px 20px;border-radius:8px;border:1px solid var(--burg);background:none;color:var(--text);font:500 .95rem Inter,system-ui,sans-serif;cursor:pointer}
+.btn.fill{background:var(--burg)}.btn:hover{border-color:var(--hi)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<style>
+nav{position:sticky;top:0;z-index:5;background:#0d080aee;border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:6px;padding-top:12px;padding-bottom:12px}
+nav b{font:600 1.2rem 'Playfair Display',serif}
+nav div{display:flex;gap:16px;flex-wrap:wrap;font-size:.9rem}nav div a{color:var(--muted)}
+.hero{position:relative;background:radial-gradient(ellipse at 20% 40%,#4a0c1c,var(--bg) 65%)}
+#net{position:absolute;inset:0;width:100%;height:100%;opacity:.55}
+.hero .wrap{position:relative;display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center;min-height:82vh;padding-top:30px;padding-bottom:30px}
+.walk{justify-self:center;width:min(400px,100%);aspect-ratio:496/780;object-fit:cover;-webkit-mask-image:radial-gradient(ellipse 72% 70% at 50% 48%,#000 68%,transparent 100%);mask-image:radial-gradient(ellipse 72% 70% at 50% 48%,#000 68%,transparent 100%)}
+h1{font-size:clamp(2.8rem,7vw,4.8rem);animation:up 1s .5s both}
+.role{color:var(--hi);letter-spacing:.28em;text-transform:uppercase;margin:14px 0;animation:up 1s 1.2s both}
+.intro{animation:up 1s 1.8s both}
+.acts{display:flex;gap:12px;flex-wrap:wrap;margin-top:26px}
+@keyframes up{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:none}}
+@media(max-width:760px){.hero .wrap{grid-template-columns:1fr;gap:10px}.walk{width:min(300px,85%)}}
+</style>
+<nav><div class="wrap"><b>Mehrin</b><div><a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#certs">Certificates</a><a href="#roadmap">Roadmap</a><a href="#ask">Ask</a><a href="#contact">Contact</a></div></div></nav>
+<header class="hero"><canvas id="net" aria-hidden="true"></canvas>
+<div class="wrap">
+<img class="walk" src="assets/walk.webp" alt="Mehrin walking forward in a black suit">
+<div>
+<h1>Fathima Mehrin</h1>
+<p class="role">Aspiring AI Engineer</p>
+<p class="muted intro">MCA student building AI-powered applications, with a growing focus on Generative AI.</p>
+<div class="acts intro"><a class="btn fill" href="#projects">View projects</a><button class="btn" data-open="resume">Resume</button></div>
+</div></div></header>
+<main class="wrap">
+
+<style>
+.about{display:grid;grid-template-columns:minmax(0,300px) minmax(0,1fr);gap:36px;align-items:start}
+.about>img{border-radius:14px;border:3px solid var(--maroon)}
+.term{background:#060305;border:1px solid var(--line);border-radius:12px;margin-top:22px;font:.88rem/1.8 ui-monospace,monospace}
+.term div{padding:8px 16px;border-bottom:1px solid var(--line);color:var(--muted)}
+.term pre{padding:14px 16px;white-space:pre-wrap;min-height:13em;font:inherit}
+@media(max-width:700px){.about{grid-template-columns:1fr}.about>img{max-width:280px;margin:auto}}
+</style>
+<section id="about"><h2>About Mehrin</h2>
+<div class="about"><img src="assets/photo.jpg" alt="Portrait of Fathima Mehrin">
+<div><p>I'm an MCA student with a BCA background and a strong interest in AI application development, Generative AI and software engineering. I like building practical projects, learn quickly and enjoy solving real problems with technology.</p>
+<div class="term"><div>mehrin@portfolio</div><pre id="term">$ whoami
+Fathima Mehrin, aspiring AI engineer
+$ cat focus.txt
+AI applications | Generative AI
+$ ls projects/
+campus-placement-system  lumi-voice-assistant
+$ echo $LOCATION
+Kerala, India</pre></div></div></div></section>
+
+<section id="skills"><h2>Skills</h2>
+<div class="grid">
+<div class="card"><h3>Programming and web</h3><div class="tags"><span>Python</span><span>PHP</span><span>HTML</span><span>CSS</span><span>Full-stack development</span><span>Flask</span></div></div>
+<div class="card"><h3>AI development</h3><div class="tags"><span>AI application development</span><span>Machine learning basics</span><span>AI integration</span><span>Ollama</span></div></div>
+<div class="card"><h3>Data and tools</h3><div class="tags"><span>SQL</span><span>MySQL</span><span>Git</span></div></div>
+<div class="card"><h3>Soft skills</h3><div class="tags"><span>Problem solving</span><span>Adaptability</span><span>Teamwork</span><span>Quick learning</span></div></div>
+<div class="card" style="border-color:var(--burg)"><h3>Currently learning</h3><div class="tags"><span>Generative AI</span><span>Prompt engineering</span><span>LLM APIs</span><span>RAG</span><span>Deep learning</span></div></div>
+</div></section>
+
+<style>
+.demo{margin-top:16px;border:1px dashed var(--burg);border-radius:10px;padding:26px;text-align:center;color:var(--muted)}
+.card h3{margin-bottom:8px}.card ul{padding-left:18px;margin-top:10px}
+</style>
+<section id="projects"><h2>Projects</h2>
+<div class="grid">
+<article class="card"><h3>Campus Placement Management System</h3><p class="muted">A web-based system that connects students with suitable job opportunities.</p>
+<ul><li>Explores machine learning for skill-based student-job matching</li><li>Combines software development with placement recommendations</li></ul>
+<div class="tags"><span>Python</span><span>PHP</span><span>MySQL</span><span>Machine learning</span></div></article>
+<article class="card"><h3>Lumi: AI Voice Assistant</h3><p class="muted">A Python voice assistant for natural, spoken interaction.</p>
+<ul><li>Speech recognition with AI-generated responses</li><li>Explores local AI models and voice processing</li></ul>
+<div class="tags"><span>Python</span><span>Ollama</span><span>Speech recognition</span></div>
+<div class="demo">▶ Voice demo video coming soon</div></article>
+</div>
+<p style="margin-top:20px"><a href="https://github.com/fathimamehrinwork" target="_blank" rel="noopener">More on GitHub →</a></p></section>
+
+<style>
+.cert img.main{width:100%;aspect-ratio:4/3;object-fit:contain;background:#fff;border-radius:8px;cursor:zoom-in;margin-bottom:14px}
+.cert .row{display:flex;gap:14px;align-items:center;justify-content:space-between;margin-top:14px;flex-wrap:wrap}
+.cert .badge{width:90px;border-radius:6px}
+.id{font:.78rem ui-monospace,monospace;overflow-wrap:anywhere;color:var(--muted)}
+</style>
+<section id="certs"><h2>Certifications</h2>
+<div class="grid">
+<article class="card cert"><img class="main" src="assets/cert-prompt.jpg" alt="One Million Prompters certificate" tabindex="0"><h3>One Million Prompters</h3><p class="muted">Dubai Future Foundation</p><p class="id">ID: Br5ufmtNECiM</p><div class="row"><a class="btn" target="_blank" rel="noopener" href="https://omp.dub.ai/certificate/Br5ufmtNECiM">Verify</a></div></article>
+<article class="card cert"><img class="main" src="assets/cert-ml.jpg" alt="Machine Learning with Python certificate" tabindex="0"><h3>Machine Learning with Python</h3><p class="muted">Cognitive Class (IBM), Oct 2026</p><p class="id">ID: de0874e5233e49dd886755f6497920b6</p><div class="row"><a class="btn" target="_blank" rel="noopener" href="https://courses.cognitiveclass.ai/certificates/de0874e5233e49dd886755f6497920b6">Verify</a><img class="badge" src="assets/badge-ml.jpg" alt="IBM badge"></div></article>
+<article class="card cert"><img class="main" src="assets/cert-bigdata.jpg" alt="NPTEL Big Data Computing certificate" tabindex="0"><h3>Big Data Computing</h3><p class="muted">NPTEL, IIT Kanpur, Aug–Oct 2026</p><p class="id">Roll no: NPTEL26CS189S354700392</p><div class="row"><a class="btn" target="_blank" rel="noopener" href="https://nptel.ac.in/verify/NOC-EF15-1TW3-23F7G">Verify</a></div></article>
+<article class="card cert"><img class="main" src="assets/cert-ai.jpg" alt="AI Fundamentals certificate" tabindex="0"><h3>AI Fundamentals: Foundations for Understanding AI</h3><p class="muted">IBM SkillsBuild, Dec 2026</p><p class="id">ID: 6JLnb8hN</p><div class="row"><a class="btn" target="_blank" rel="noopener" href="https://www.credly.com/go/6JLnb8hN">Verify badge</a><img class="badge" style="width:110px" src="assets/badge-ai.jpg" alt="IBM SkillsBuild badge"></div></article>
+</div></section>
+
+<style>
+.road{list-style:none;border-left:2px solid var(--maroon);margin-left:8px}
+.road li{position:relative;padding:0 0 28px 26px}
+.road li::before{content:"";position:absolute;left:-8px;top:7px;width:14px;height:14px;border-radius:50%;background:var(--burg)}
+.road li.now::before{background:var(--bg);border:3px solid var(--hi)}
+.road small{color:var(--hi);letter-spacing:.1em;text-transform:uppercase}
+</style>
+<section id="roadmap"><h2>Learning roadmap</h2>
+<ul class="road">
+<li><small>2022–2025</small><h3>BCA, Computer Applications</h3><p class="muted">Ilahia College of Arts and Science, Pezhakkappilly</p></li>
+<li><small>2025–2027</small><h3>MCA, Computer Applications</h3><p class="muted">MES AIMAT, Marampilly</p></li>
+<li><small>Completed</small><h3>Foundations</h3><p class="muted">Python, machine learning basics, AI fundamentals, prompting and big data computing</p></li>
+<li><small>Built</small><h3>Projects</h3><p class="muted">Campus Placement Management System and Lumi</p></li>
+<li class="now"><small>Now learning</small><h3>Generative AI</h3><p class="muted">Prompt engineering, LLM APIs, RAG and deep learning</p></li>
+</ul></section>
+
+<style>
+#qs{display:flex;flex-wrap:wrap;gap:10px}
+#ans{margin-top:18px;border-left:3px solid var(--burg);min-height:4em}
+</style>
+<section id="ask"><h2>Ask about Mehrin</h2><p class="muted" style="margin-bottom:16px">Tap a question for a ready-written answer.</p>
+<div id="qs"></div><p id="ans" class="card" aria-live="polite">Choose a question above.</p></section>
+
+<section id="contact"><h2>Contact</h2><p>I'm open to internships and entry-level AI roles.</p>
+<div class="grid" style="margin-top:20px">
+<div class="card"><h3>Email</h3><p>fmehrin.work@gmail.com</p><button class="btn" id="copy" style="margin-top:12px">Copy email</button></div>
+<div class="card"><h3>LinkedIn</h3><a target="_blank" rel="noopener" href="https://www.linkedin.com/in/tafathimamehrin/">linkedin.com/in/tafathimamehrin</a></div>
+<div class="card"><h3>GitHub</h3><a target="_blank" rel="noopener" href="https://github.com/fathimamehrinwork">github.com/fathimamehrinwork</a></div>
+</div></section>
+</main>
+
+<style>
+dialog{margin:auto;width:min(820px,94vw);max-height:90vh;background:var(--card);color:var(--text);border:1px solid var(--burg);border-radius:14px;padding:22px;overflow:auto}
+dialog::backdrop{background:#000c}
+dialog form{text-align:right;margin-bottom:12px}
+dialog h4{color:var(--hi);text-transform:uppercase;letter-spacing:.1em;font-size:.8rem;margin:18px 0 4px;border-bottom:1px solid var(--line)}
+</style>
+<dialog id="resume"><form method="dialog"><button class="btn">Close</button></form>
+<h2 style="margin:0">Fathima Mehrin</h2><p class="muted">Aspiring AI Engineer · Muvattupuzha, Kerala · fmehrin.work@gmail.com</p>
+<h4>Summary</h4><p>MCA student with a BCA background and a strong interest in AI application development, Generative AI and software engineering.</p>
+<h4>Skills</h4><p>Python, PHP, HTML, CSS, full-stack development, SQL, MySQL, Flask, Ollama, Git, AI application development, machine learning basics, AI integration.</p>
+<h4>Projects</h4><p><b>Campus Placement Management System</b> (Python, PHP, MySQL, machine learning): web-based placement system, exploring skill-based student-job matching.</p><p><b>Lumi, AI Voice Assistant</b> (Python, Ollama): voice interaction with speech recognition and AI-generated responses.</p>
+<h4>Education</h4><p>MCA, MES AIMAT, Marampilly (2025–2027)<br>BCA, Ilahia College of Arts and Science, Pezhakkappilly (2022–2025)</p>
+<h4>Certifications</h4><p>Machine Learning with Python (Cognitive Class / IBM)<br>One Million Prompters (Dubai Future Foundation)<br>Big Data Computing (NPTEL / IIT Kanpur)<br>AI Fundamentals (IBM SkillsBuild)</p>
+<h4>Languages</h4><p>English, Malayalam</p></dialog>
+<dialog id="zoom"><form method="dialog"><button class="btn">Close</button></form><img id="big" alt=""></dialog>
+
+<script>
+const $=s=>document.querySelector(s),all=s=>document.querySelectorAll(s);
+const calm=matchMedia('(prefers-reduced-motion: reduce)').matches;
+if(calm)$('.walk').src='assets/still.jpg';
+all('[data-open]').forEach(b=>b.onclick=()=>$('#'+b.dataset.open).showModal());
+all('.cert img.main').forEach(i=>{const o=()=>{$('#big').src=i.src;$('#big').alt=i.alt;$('#zoom').showModal()};i.onclick=o;i.onkeydown=e=>{if(e.key==='Enter')o()}});
+$('#copy').onclick=e=>navigator.clipboard.writeText('fmehrin.work@gmail.com').then(()=>e.target.textContent='Copied').catch(()=>e.target.textContent='Select the address above');
+const QA=[["What projects has she built?","Mehrin built a Campus Placement Management System and Lumi, a Python AI voice assistant."],["What are her skills?","Python, PHP, HTML, CSS, SQL, MySQL, Flask, Ollama, Git, machine learning basics and AI integration."],["What is she learning now?","Generative AI, prompt engineering, LLM APIs, RAG and deep learning."],["What is she studying?","Mehrin is doing her MCA at MES AIMAT (2025–2027) after a BCA."],["Is she open to work?","Yes, to internships and entry-level AI roles. Email fmehrin.work@gmail.com."]];
+QA.forEach(([q,a])=>{const b=document.createElement('button');b.className='btn';b.textContent=q;b.onclick=()=>$('#ans').textContent=a;$('#qs').append(b)});
+const t=$('#term'),full=t.textContent;
+if(!calm&&'IntersectionObserver'in window){const o=new IntersectionObserver(es=>{if(!es[0].isIntersecting)return;o.disconnect();let i=0;const id=setInterval(()=>{t.textContent=full.slice(0,++i);if(i>=full.length)clearInterval(id)},28)},{threshold:.4});t.textContent='';o.observe(t)}
+const c=$('#net'),x=c.getContext('2d');let P=[];
+function size(){c.width=c.offsetWidth;c.height=c.offsetHeight;const n=Math.min(70,c.width*c.height/14000|0);P=Array.from({length:n},()=>({x:Math.random()*c.width,y:Math.random()*c.height,a:(Math.random()-.5)*.35,b:(Math.random()-.5)*.35}))}
+function draw(){x.clearRect(0,0,c.width,c.height);x.fillStyle='#e0566f';P.forEach((p,i)=>{if(!calm){p.x+=p.a;p.y+=p.b;if(p.x<0||p.x>c.width)p.a*=-1;if(p.y<0||p.y>c.height)p.b*=-1}x.beginPath();x.arc(p.x,p.y,1.6,0,7);x.fill();for(let j=i+1;j<P.length;j++){const q=P[j],d=Math.hypot(p.x-q.x,p.y-q.y);if(d<120){x.strokeStyle=`rgba(180,45,75,${1-d/120})`;x.beginPath();x.moveTo(p.x,p.y);x.lineTo(q.x,q.y);x.stroke()}}});if(!calm)requestAnimationFrame(draw)}
+size();draw();addEventListener('resize',()=>{size();if(calm)draw()});
+</script>
+</body>
+</html>
