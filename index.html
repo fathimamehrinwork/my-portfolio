@@ -34,19 +34,23 @@ nav b{font:600 1.2rem 'Playfair Display',serif}
 nav div{display:flex;gap:16px;flex-wrap:wrap;font-size:.9rem}nav div a{color:var(--muted)}
 .hero{position:relative;background:radial-gradient(ellipse at 20% 40%,#4a0c1c,var(--bg) 65%)}
 #net{position:absolute;inset:0;width:100%;height:100%;opacity:.55}
-.hero .wrap{position:relative;display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center;min-height:82vh;padding-top:30px;padding-bottom:30px}
-.walk{justify-self:center;width:min(400px,100%);aspect-ratio:496/780;object-fit:cover;-webkit-mask-image:radial-gradient(ellipse 72% 70% at 50% 48%,#000 68%,transparent 100%);mask-image:radial-gradient(ellipse 72% 70% at 50% 48%,#000 68%,transparent 100%)}
+.hero .wrap{position:relative;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;min-height:82vh;padding-top:30px;padding-bottom:30px}
+.hero{overflow:hidden;background:#0d080a}
+.stage,.stage i{position:absolute;display:block}.stage{inset:0}
+.stage .glow{inset:0 0 28% 0;background:radial-gradient(ellipse 45% 75% at 16% 60%,#6d122888,transparent),radial-gradient(ellipse 30% 70% at 88% 55%,#4a0c1c99,transparent)}
+.stage .bar{top:0;bottom:28%;width:4px;background:linear-gradient(transparent,#8e1f3a 45%,#e0566f);box-shadow:0 0 26px 6px #8e1f3a88;animation:breathe 5s ease-in-out infinite alternate}
+.stage .floor{left:0;right:0;bottom:0;height:28%;border-top:1px solid #8e1f3a;background:repeating-linear-gradient(90deg,transparent 0 11%,#e0566f14 12%,transparent 14% 23%),linear-gradient(#35101b,#090507 75%);box-shadow:0 -8px 36px #8e1f3a55}
+@keyframes breathe{from{opacity:.45}to{opacity:1}}
 h1{font-size:clamp(2.8rem,7vw,4.8rem);animation:up 1s .5s both}
 .role{color:var(--hi);letter-spacing:.28em;text-transform:uppercase;margin:14px 0;animation:up 1s 1.2s both}
 .intro{animation:up 1s 1.8s both}
-.acts{display:flex;gap:12px;flex-wrap:wrap;margin-top:26px}
+.acts{justify-content:center;display:flex;gap:12px;flex-wrap:wrap;margin-top:26px}
 @keyframes up{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:none}}
-@media(max-width:760px){.hero .wrap{grid-template-columns:1fr;gap:10px}.walk{width:min(300px,85%)}}
 </style>
 <nav><div class="wrap"><b>Mehrin</b><div><a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#certs">Certificates</a><a href="#roadmap">Roadmap</a><a href="#ask">Ask</a><a href="#contact">Contact</a></div></div></nav>
-<header class="hero"><canvas id="net" aria-hidden="true"></canvas>
+<header class="hero"><div class="stage" aria-hidden="true"><i class="glow"></i><i class="bar" style="left:7%"></i><i class="bar" style="left:17%;opacity:.5"></i><i class="bar" style="right:10%;animation-delay:-2s"></i><i class="floor"></i></div>
+<canvas id="net" aria-hidden="true"></canvas>
 <div class="wrap">
-<img class="walk" src="assets/walk.webp" alt="Mehrin walking forward in a black suit">
 <div>
 <h1>Fathima Mehrin</h1>
 <p class="role">Aspiring AI Engineer</p>
@@ -137,7 +141,7 @@ Kerala, India</pre></div></div></div></section>
 <section id="ask"><h2>Ask about Mehrin</h2><p class="muted" style="margin-bottom:16px">Tap a question for a ready-written answer.</p>
 <div id="qs"></div><p id="ans" class="card" aria-live="polite">Choose a question above.</p></section>
 
-<section id="contact"><h2>Contact</h2><p>I'm open to internships and entry-level AI roles.</p>
+<section id="contact"><h2>Contact</h2><p>I'm open to internships and AI engineering roles where I can build, learn and grow.</p>
 <div class="grid" style="margin-top:20px">
 <div class="card"><h3>Email</h3><p>fmehrin.work@gmail.com</p><button class="btn" id="copy" style="margin-top:12px">Copy email</button></div>
 <div class="card"><h3>LinkedIn</h3><a target="_blank" rel="noopener" href="https://www.linkedin.com/in/tafathimamehrin/">linkedin.com/in/tafathimamehrin</a></div>
@@ -164,11 +168,10 @@ dialog h4{color:var(--hi);text-transform:uppercase;letter-spacing:.1em;font-size
 <script>
 const $=s=>document.querySelector(s),all=s=>document.querySelectorAll(s);
 const calm=matchMedia('(prefers-reduced-motion: reduce)').matches;
-if(calm)$('.walk').src='assets/still.jpg';
 all('[data-open]').forEach(b=>b.onclick=()=>$('#'+b.dataset.open).showModal());
 all('.cert img.main').forEach(i=>{const o=()=>{$('#big').src=i.src;$('#big').alt=i.alt;$('#zoom').showModal()};i.onclick=o;i.onkeydown=e=>{if(e.key==='Enter')o()}});
 $('#copy').onclick=e=>navigator.clipboard.writeText('fmehrin.work@gmail.com').then(()=>e.target.textContent='Copied').catch(()=>e.target.textContent='Select the address above');
-const QA=[["What projects has she built?","Mehrin built a Campus Placement Management System and Lumi, a Python AI voice assistant."],["What are her skills?","Python, PHP, HTML, CSS, SQL, MySQL, Flask, Ollama, Git, machine learning basics and AI integration."],["What is she learning now?","Generative AI, prompt engineering, LLM APIs, RAG and deep learning."],["What is she studying?","Mehrin is doing her MCA at MES AIMAT (2025–2027) after a BCA."],["Is she open to work?","Yes, to internships and entry-level AI roles. Email fmehrin.work@gmail.com."]];
+const QA=[["What projects has she built?","Mehrin built a Campus Placement Management System and Lumi, a Python AI voice assistant."],["What are her skills?","Python, PHP, HTML, CSS, SQL, MySQL, Flask, Ollama, Git, machine learning basics and AI integration."],["What is she learning now?","Generative AI, prompt engineering, LLM APIs, RAG and deep learning."],["What is she studying?","Mehrin is doing her MCA at MES AIMAT (2025–2027) after a BCA."],["Is she open to work?","Yes, to internships and AI roles. Email fmehrin.work@gmail.com."]];
 QA.forEach(([q,a])=>{const b=document.createElement('button');b.className='btn';b.textContent=q;b.onclick=()=>$('#ans').textContent=a;$('#qs').append(b)});
 const t=$('#term'),full=t.textContent;
 if(!calm&&'IntersectionObserver'in window){const o=new IntersectionObserver(es=>{if(!es[0].isIntersecting)return;o.disconnect();let i=0;const id=setInterval(()=>{t.textContent=full.slice(0,++i);if(i>=full.length)clearInterval(id)},28)},{threshold:.4});t.textContent='';o.observe(t)}
